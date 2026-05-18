@@ -1,6 +1,6 @@
 # Block Patterns
 
-Das Theme liefert **sechs vorgefertigte Inhaltsmuster (Block Patterns)**, die per Drag-and-drop in jede Seite eingefügt werden können. Sie sind im Block-Editor unter **„Patterns" → Kategorie „DPSG"** zu finden.
+Das Theme liefert **sechs vorgefertigte Inhaltsmuster (Block Patterns)**, die per Drag-and-drop in jede Seite eingefügt werden können. Sie sind im Block-Editor unter **„Blöcke" → Kategorie „DPSG"** zu finden.
 
 ## Übersicht
 
@@ -25,10 +25,9 @@ Hervorgehobener Hinweisblock mit Link zum Schutzkonzept des Stammes. Pflicht-Bes
 ## Pattern einfügen
 
 1. Im Block-Editor auf das **„+"-Symbol** klicken
-2. Tab **„Patterns"** wählen
-3. Kategorie **„DPSG"** auswählen
-4. Gewünschtes Pattern per Klick einfügen
-5. Inhalte (Texte, Bilder, Links) anpassen
+2. Suche "DPSG"
+3. Gewünschtes Pattern per Klick einfügen
+4. Inhalte (Texte, Bilder, Links) anpassen
 
 ## Patterns kombinieren
 
