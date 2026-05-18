@@ -37,4 +37,4 @@ Wer lieber ohne Demo-Inhalte beginnen möchte, klickt im Banner auf **„Nein da
 
 ## Setup nachträglich ausführen
 
-Falls der Hinweis-Banner versehentlich geschlossen wurde, kann der Setup-Assistent über **Design → DPSG Setup** erneut aufgerufen werden.
+Falls der Hinweis-Banner versehentlich geschlossen wurde, kann der Setup-Assistent über **Design → Anderes Theme aktivieren → DPSG Theme erneut aktvieren** erneut aufgerufen werden.
