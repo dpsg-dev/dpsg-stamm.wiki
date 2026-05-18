@@ -5,7 +5,7 @@ Willkommen im Wiki des **DPSG Stamm Theme** – einem kostenlosen, datenschutzko
 ## 🚀 Schnellstart
 
 - 📥 **[Theme herunterladen (ZIP)](https://github.com/ahobitt/dpsg-stamm/releases/latest/download/dpsg-stamm-theme.zip)**
-- 🧪 **[Live-Demo im WordPress Playground öffnen](https://playground.wordpress.net/#%7B%22landingPage%22%3A%22%2F%22%2C%22steps%22%3A%5B%7B%22step%22%3A%22installTheme%22%2C%22themeZipFile%22%3A%7B%22resource%22%3A%22url%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fahobitt%2Fdpsg-stamm%2Freleases%2Flatest%2Fdownload%2Fdpsg-stamm-theme.zip%22%7D%2C%22options%22%3A%7B%22activate%22%3Atrue%7D%7D%5D%7D)**
+- 🧪 **[Live-Demo im WordPress Playground öffnen](https://playground.wordpress.net/#%7B%22landingPage%22%3A%22%2F%22%2C%22steps%22%3A%5B%7B%22step%22%3A%22installTheme%22%2C%22themeZipFile%22%3A%7B%22resource%22%3A%22url%22%2C%22url%22%3A%22https%3A%2F%2Fdownloads.wordpress.org%2Ftheme%2Ftwentytwentyfour.1.4.zip%22%7D%2C%22options%22%3A%7B%22activate%22%3Afalse%7D%7D%2C%7B%22step%22%3A%22installTheme%22%2C%22themeZipFile%22%3A%7B%22resource%22%3A%22url%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fahobitt%2Fdpsg-stamm%2Freleases%2Flatest%2Fdownload%2Fdpsg-stamm-theme.zip%22%7D%2C%22options%22%3A%7B%22activate%22%3Atrue%7D%7D%5D%7D)**
 - 📝 **[Ausführlicher Blogartikel von Eric Schümann](https://schuemann.it/2026/04/18/dpsg-stamm-theme-datenschutzkonformes-wordpress-block-theme-fuer-dpsg-staemme/)**
 
 ## 📚 Inhaltsverzeichnis
