@@ -14,6 +14,14 @@ Das Theme enthält **kein eingebautes Kontaktformular**.
 3. Shortcode `[contact-form-7 ...]` in die Kontaktseite einbetten
 4. **DSGVO-Pflicht:** Datenschutz-Checkbox als Pflichtfeld ergänzen
 
+## Auslagenerstattung: Scout Reimbursement Pro
+
+Für Stämme, die Auslagen und Belege digital über die Website erfassen möchten.
+
+Empfehlung: [Scout Reimbursement Pro](https://wordpress.org/plugins/scout-reimbursement-pro/) – digitales Erstattungssystem mit Beleg-Upload, Freigabe-Workflow per E-Mail und Benachrichtigungen für Vorstand, Kasse und Antragstellende.
+
+Voraussetzung: Contact Form 7.
+
 ## 📅 Kalender & Termine: ICS Calendar
 
 Für die Anzeige von Terminen aus externen Kalendern (z. B. Google Calendar, Nextcloud, Outlook).
