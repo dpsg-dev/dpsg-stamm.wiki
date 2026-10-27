@@ -6,7 +6,7 @@ Die Installation des DPSG Stamm Theme erfolgt in drei einfachen Schritten.
 
 Lade die etwa 2 MB große ZIP-Datei aus dem aktuellen Release herunter:
 
-👉 **[dpsg-stamm-theme.zip herunterladen](https://github.com/ahobitt/dpsg-stamm/releases/latest/download/dpsg-stamm-theme.zip)**
+👉 **[dpsg-stamm-theme.zip herunterladen](https://github.com/dpsg-dev/dpsg-stamm/releases/latest/download/dpsg-stamm-theme.zip)**
 
 ## 2. Parent-Theme sicherstellen
 
