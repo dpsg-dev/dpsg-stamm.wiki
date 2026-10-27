@@ -4,7 +4,7 @@ Mit **[WordPress Playground](https://playground.wordpress.net/)** lässt sich da
 
 ## 👉 Direkt-Link
 
-**[Live-Demo öffnen](https://playground.wordpress.net/#%7B%22landingPage%22%3A%22%2F%22%2C%22steps%22%3A%5B%7B%22step%22%3A%22installTheme%22%2C%22themeZipFile%22%3A%7B%22resource%22%3A%22url%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fahobitt%2Fdpsg-stamm%2Freleases%2Flatest%2Fdownload%2Fdpsg-stamm-theme.zip%22%7D%2C%22options%22%3A%7B%22activate%22%3Atrue%7D%7D%5D%7D)**
+**[Live-Demo öffnen](https://playground.wordpress.net/#%7B%22landingPage%22%3A%22%2F%22%2C%22steps%22%3A%5B%7B%22step%22%3A%22installTheme%22%2C%22themeZipFile%22%3A%7B%22resource%22%3A%22url%22%2C%22url%22%3A%22https%3A%2F%2Fdownloads.wordpress.org%2Ftheme%2Ftwentytwentyfour.1.4.zip%22%7D%2C%22options%22%3A%7B%22activate%22%3Afalse%7D%7D%2C%7B%22step%22%3A%22installTheme%22%2C%22themeZipFile%22%3A%7B%22resource%22%3A%22url%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fdpsg-dev%2Fdpsg-stamm%2Freleases%2Flatest%2Fdownload%2Fdpsg-stamm-theme.zip%22%7D%2C%22options%22%3A%7B%22activate%22%3Atrue%7D%7D%5D%7D)**
 
 > 💡 **Tipp:** Um die Beispielinhalte zu sehen, im Playground-Backend einmal den **Setup-Assistenten** durchlaufen lassen.
 
@@ -18,7 +18,7 @@ Mit **[WordPress Playground](https://playground.wordpress.net/)** lässt sich da
       "step": "installTheme",
       "themeZipFile": {
         "resource": "url",
-        "url": "https://github.com/ahobitt/dpsg-stamm/releases/latest/download/dpsg-stamm-theme.zip"
+        "url": "https://github.com/dpsg-dev/dpsg-stamm/releases/latest/download/dpsg-stamm-theme.zip"
       },
       "options": { "activate": true }
     }
