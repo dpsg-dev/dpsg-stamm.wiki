@@ -7,7 +7,7 @@ Bevor das DPSG Stamm Theme installiert wird, sollten folgende technische Mindest
 | Komponente   | Mindestversion       | Empfohlen            |
 |--------------|----------------------|----------------------|
 | WordPress    | 6.6                  | aktuelle Hauptversion|
-| PHP          | 7.4                  | 8.1 oder höher       |
+| PHP          | 7.4                  | 8.3 oder höher       |
 | Parent-Theme | Twenty Twenty-Four   | aktuelle Version     |
 
 ## Parent-Theme installieren
