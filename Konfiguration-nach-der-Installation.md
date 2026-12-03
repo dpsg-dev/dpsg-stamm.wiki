@@ -1,17 +1,17 @@
 # Konfiguration nach der Installation
 
-Nach der Theme-Aktivierung und dem Setup-Assistenten sollten folgende Schritte durchgeführt werden, bevor die Website live geht.
+Nach der Theme-Aktivierung und dem [Einrichtungs-Assistenten](Setup-Assistent) sollten folgende Schritte durchgeführt werden, bevor die Website live geht. Viele Angaben (Name, Logo, Kontakt, Impressum, Stufen) fragt der Assistent bereits ab.
 
 ## 1. Impressum und Datenschutzerklärung befüllen
 
-Der Setup-Assistent legt beide Seiten als **Entwürfe** an. Erkennbar an einem auffälligen roten Warnhinweis im Seiteninhalt.
+Der Einrichtungs-Assistent legt beide Seiten als **Entwürfe** an. Mit Angaben aus dem Schritt „Kontakt & Impressum“ ist das Impressum schon ausgefüllt und trägt einen gelben Prüfhinweis; fehlende Angaben sind mit „[bitte ergänzen]“ markiert. Ohne Angaben trägt es einen roten Warnhinweis.
 
 Vor dem Veröffentlichen müssen dort die echten Stammes-Daten eingetragen werden:
 
-- Vollständige Adresse
-- Vorstand (Namen & Funktion)
-- Kontaktdaten (E-Mail, ggf. Telefon)
-- Angaben zum Datenschutzbeauftragten des Trägervereins
+* Vollständige Adresse
+* Vorstand (Namen & Funktion)
+* Kontaktdaten (E-Mail, ggf. Telefon)
+* Angaben zum Datenschutzbeauftragten des Trägervereins
 
 > ⚖️ **Rechtlich verpflichtend:** Impressum und Datenschutzerklärung sind gesetzlich vorgeschrieben. Im Zweifel den Vorstand oder die Diözese um Hilfe bitten.
 
@@ -23,7 +23,7 @@ Der Setup-Assistent setzt die Startseite automatisch als Frontpage. Wer ohne Bei
 
 ## 3. Logo anpassen
 
-Das mitgelieferte DPSG-Logo im Header kann gegen ein Stammes-spezifisches Logo ausgetauscht werden:
+Das mitgelieferte DPSG-Logo im Header kann gegen ein Stammes-spezifisches Logo ausgetauscht werden: am einfachsten im ersten Schritt des Einrichtungs-Assistenten (**Design → DPSG-Einrichtung**), alternativ so:
 
 1. **Design → Editor → Templates → Header** öffnen
 2. Logo-Block anklicken
@@ -43,14 +43,14 @@ Empfehlung für den Footer: mindestens **Impressum** und **Datenschutzerklärung
 
 Das Theme enthält Platzhalterbilder, die vor dem Launch durch echte Fotos aus dem Stamm ersetzt werden sollten. Besonders wirkungsvoll sind:
 
-- **Hero-Bild** auf der Startseite
-- **Teamfotos** im Leitungsteam-Pattern
+* **Hero-Bild** auf der Startseite
+* **Teamfotos** im Leitungsteam-Pattern
 
 ## 6. Beiträge und „Aktuelles"-Seite einrichten
 
 Neuigkeiten, Aktionsberichte und Termine können als normale WordPress-Beiträge angelegt werden.
 
-Für eine Blog-Übersicht:
+Seit Version 1.1.5 legt der Assistent die Seite **„Aktuelles"** an und stellt sie als Beitragsseite ein, sofern noch keine eingestellt ist. Von Hand:
 
 1. Neue Seite **„Aktuelles"** anlegen (leer lassen)
 2. **Einstellungen → Lesen → Beitragsseite** → „Aktuelles" auswählen
